@@ -90,7 +90,7 @@ AI_Retail_Business_Intelligence/
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Subhasree78/AI-Retail-Business-Intelligence
    cd AI_Retail_Business_Intelligence
    ```
 
