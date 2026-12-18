@@ -1,0 +1,128 @@
+Retail Business Overview:
+Total revenue: 10666684.54
+Total quantity sold: 5588376
+Total invoices: 19960
+Identified customers: 4338
+
+Monthly Sales: Revenue for 2010-12 was 823746.14.
+
+Monthly Sales: Revenue for 2011-01 was 691364.56.
+
+Monthly Sales: Revenue for 2011-02 was 523631.89.
+
+Monthly Sales: Revenue for 2011-03 was 717639.36.
+
+Monthly Sales: Revenue for 2011-04 was 537808.62.
+
+Monthly Sales: Revenue for 2011-05 was 770536.02.
+
+Monthly Sales: Revenue for 2011-06 was 761739.90.
+
+Monthly Sales: Revenue for 2011-07 was 719221.19.
+
+Monthly Sales: Revenue for 2011-08 was 759138.38.
+
+Monthly Sales: Revenue for 2011-09 was 1058590.17.
+
+Monthly Sales: Revenue for 2011-10 was 1154979.30.
+
+Monthly Sales: Revenue for 2011-11 was 1509496.33.
+
+Monthly Sales: Revenue for 2011-12 was 638792.68.
+
+Country Sales: Total revenue from United Kingdom was 9025222.08.
+
+Country Sales: Total revenue from Netherlands was 285446.34.
+
+Country Sales: Total revenue from EIRE was 283453.96.
+
+Country Sales: Total revenue from Germany was 228867.14.
+
+Country Sales: Total revenue from France was 209715.11.
+
+Country Sales: Total revenue from Australia was 138521.31.
+
+Country Sales: Total revenue from Spain was 61577.11.
+
+Country Sales: Total revenue from Switzerland was 57089.90.
+
+Country Sales: Total revenue from Belgium was 41196.34.
+
+Country Sales: Total revenue from Sweden was 38378.33.
+
+Country Sales: Total revenue from Japan was 37416.37.
+
+Country Sales: Total revenue from Norway was 36165.44.
+
+Country Sales: Total revenue from Portugal was 33747.10.
+
+Country Sales: Total revenue from Finland was 22546.08.
+
+Country Sales: Total revenue from Singapore was 21279.29.
+
+Country Sales: Total revenue from Channel Islands was 20450.44.
+
+Country Sales: Total revenue from Denmark was 18955.34.
+
+Country Sales: Total revenue from Italy was 17483.24.
+
+Country Sales: Total revenue from Hong Kong was 15691.80.
+
+Country Sales: Total revenue from Cyprus was 13590.38.
+
+Country Sales: Total revenue from Austria was 10198.68.
+
+Country Sales: Total revenue from Israel was 8135.26.
+
+Country Sales: Total revenue from Poland was 7334.65.
+
+Country Sales: Total revenue from Greece was 4760.52.
+
+Country Sales: Total revenue from Unspecified was 4749.79.
+
+Country Sales: Total revenue from Iceland was 4310.00.
+
+Country Sales: Total revenue from Canada was 3666.38.
+
+Country Sales: Total revenue from USA was 3580.39.
+
+Country Sales: Total revenue from Malta was 2725.59.
+
+Country Sales: Total revenue from United Arab Emirates was 1902.28.
+
+Country Sales: Total revenue from Lebanon was 1693.88.
+
+Country Sales: Total revenue from Lithuania was 1661.06.
+
+Country Sales: Total revenue from European Community was 1300.25.
+
+Country Sales: Total revenue from Brazil was 1143.60.
+
+Country Sales: Total revenue from RSA was 1002.31.
+
+Country Sales: Total revenue from Czech Republic was 826.74.
+
+Country Sales: Total revenue from Bahrain was 754.14.
+
+Country Sales: Total revenue from Saudi Arabia was 145.92.
+
+Top Product: DOTCOM POSTAGE (Product Code: DOT) generated revenue of 206248.77.
+
+Top Product: REGENCY CAKESTAND 3 TIER (Product Code: 22423) generated revenue of 174484.74.
+
+Top Product: PAPER CRAFT , LITTLE BIRDIE (Product Code: 23843) generated revenue of 168469.60.
+
+Top Product: WHITE HANGING HEART T-LIGHT HOLDER (Product Code: 85123A) generated revenue of 104340.29.
+
+Top Product: PARTY BUNTING (Product Code: 47566) generated revenue of 99504.33.
+
+Top Product: JUMBO BAG RED RETROSPOT (Product Code: 85099B) generated revenue of 94340.05.
+
+Top Product: MEDIUM CERAMIC TOP STORAGE JAR (Product Code: 23166) generated revenue of 81700.92.
+
+Top Product: Manual (Product Code: M) generated revenue of 78110.27.
+
+Top Product: POSTAGE (Product Code: POST) generated revenue of 78101.88.
+
+Top Product: RABBIT NIGHT LIGHT (Product Code: 23084) generated revenue of 66964.99.
+

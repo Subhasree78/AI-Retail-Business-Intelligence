@@ -1,0 +1,445 @@
+[
+    {
+        "page_content": "Retail Business Overview:\nTotal revenue: 10666684.54\nTotal quantity sold: 5588376\nTotal invoices: 19960\nIdentified customers: 4338",
+        "metadata": {
+            "document_type": "business_overview"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2010-12 was 823746.14.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2010-12"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-01 was 691364.56.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-01"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-02 was 523631.89.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-02"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-03 was 717639.36.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-03"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-04 was 537808.62.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-04"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-05 was 770536.02.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-05"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-06 was 761739.90.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-06"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-07 was 719221.19.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-07"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-08 was 759138.38.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-08"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-09 was 1058590.17.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-09"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-10 was 1154979.30.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-10"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-11 was 1509496.33.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-11"
+        }
+    },
+    {
+        "page_content": "Monthly Sales: Revenue for 2011-12 was 638792.68.",
+        "metadata": {
+            "document_type": "monthly_sales",
+            "year_month": "2011-12"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from United Kingdom was 9025222.08.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "United Kingdom"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Netherlands was 285446.34.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Netherlands"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from EIRE was 283453.96.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "EIRE"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Germany was 228867.14.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Germany"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from France was 209715.11.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "France"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Australia was 138521.31.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Australia"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Spain was 61577.11.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Spain"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Switzerland was 57089.90.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Switzerland"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Belgium was 41196.34.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Belgium"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Sweden was 38378.33.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Sweden"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Japan was 37416.37.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Japan"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Norway was 36165.44.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Norway"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Portugal was 33747.10.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Portugal"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Finland was 22546.08.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Finland"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Singapore was 21279.29.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Singapore"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Channel Islands was 20450.44.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Channel Islands"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Denmark was 18955.34.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Denmark"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Italy was 17483.24.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Italy"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Hong Kong was 15691.80.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Hong Kong"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Cyprus was 13590.38.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Cyprus"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Austria was 10198.68.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Austria"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Israel was 8135.26.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Israel"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Poland was 7334.65.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Poland"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Greece was 4760.52.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Greece"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Unspecified was 4749.79.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Unspecified"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Iceland was 4310.00.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Iceland"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Canada was 3666.38.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Canada"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from USA was 3580.39.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "USA"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Malta was 2725.59.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Malta"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from United Arab Emirates was 1902.28.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "United Arab Emirates"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Lebanon was 1693.88.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Lebanon"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Lithuania was 1661.06.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Lithuania"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from European Community was 1300.25.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "European Community"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Brazil was 1143.60.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Brazil"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from RSA was 1002.31.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "RSA"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Czech Republic was 826.74.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Czech Republic"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Bahrain was 754.14.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Bahrain"
+        }
+    },
+    {
+        "page_content": "Country Sales: Total revenue from Saudi Arabia was 145.92.",
+        "metadata": {
+            "document_type": "country_sales",
+            "country": "Saudi Arabia"
+        }
+    },
+    {
+        "page_content": "Top Product: DOTCOM POSTAGE (Product Code: DOT) generated revenue of 206248.77.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "DOT",
+            "description": "DOTCOM POSTAGE"
+        }
+    },
+    {
+        "page_content": "Top Product: REGENCY CAKESTAND 3 TIER (Product Code: 22423) generated revenue of 174484.74.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "22423",
+            "description": "REGENCY CAKESTAND 3 TIER"
+        }
+    },
+    {
+        "page_content": "Top Product: PAPER CRAFT , LITTLE BIRDIE (Product Code: 23843) generated revenue of 168469.60.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "23843",
+            "description": "PAPER CRAFT , LITTLE BIRDIE"
+        }
+    },
+    {
+        "page_content": "Top Product: WHITE HANGING HEART T-LIGHT HOLDER (Product Code: 85123A) generated revenue of 104340.29.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "85123A",
+            "description": "WHITE HANGING HEART T-LIGHT HOLDER"
+        }
+    },
+    {
+        "page_content": "Top Product: PARTY BUNTING (Product Code: 47566) generated revenue of 99504.33.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "47566",
+            "description": "PARTY BUNTING"
+        }
+    },
+    {
+        "page_content": "Top Product: JUMBO BAG RED RETROSPOT (Product Code: 85099B) generated revenue of 94340.05.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "85099B",
+            "description": "JUMBO BAG RED RETROSPOT"
+        }
+    },
+    {
+        "page_content": "Top Product: MEDIUM CERAMIC TOP STORAGE JAR (Product Code: 23166) generated revenue of 81700.92.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "23166",
+            "description": "MEDIUM CERAMIC TOP STORAGE JAR"
+        }
+    },
+    {
+        "page_content": "Top Product: Manual (Product Code: M) generated revenue of 78110.27.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "M",
+            "description": "Manual"
+        }
+    },
+    {
+        "page_content": "Top Product: POSTAGE (Product Code: POST) generated revenue of 78101.88.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "POST",
+            "description": "POSTAGE"
+        }
+    },
+    {
+        "page_content": "Top Product: RABBIT NIGHT LIGHT (Product Code: 23084) generated revenue of 66964.99.",
+        "metadata": {
+            "document_type": "top_product",
+            "stock_code": "23084",
+            "description": "RABBIT NIGHT LIGHT"
+        }
+    }
+]

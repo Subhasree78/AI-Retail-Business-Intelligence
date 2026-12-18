@@ -1,0 +1,27 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large datasets
+data/raw/
+data/processed/*.csv
+data/processed/*.db
+data/processed/*.pkl
+
+# ChromaDB vector database
+data/processed/chroma_db/
+
+# Temporary files
+*.log
+
+# Local backup scripts
+*_backup.py
